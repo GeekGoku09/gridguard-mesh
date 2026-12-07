@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>GridGuard Mesh — Regional operations</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="GridGuard Mesh home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span><strong>gridguard</strong><small>M E S H</small></span>
+      </a>
+      <div class="workspace-switch"><span class="workspace-dot"></span><span><small>WORKSPACE</small><strong>Regional operations</strong></span><span class="chevron">⌄</span></div>
+      <p class="nav-label">OPERATIONS</p>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="assets"><span class="nav-icon">⌘</span>Edge gateways <span class="nav-count" id="navAssetCount">9</span></button>
+        <button class="nav-item" data-page="incidents"><span class="nav-icon">◉</span>Review queue <span class="nav-count alert-count" id="navIncidentCount">0</span></button>
+        <button class="nav-item" data-page="audit"><span class="nav-icon">≋</span>Command audit</button>
+      </nav>
+      <p class="nav-label nav-label-lower">CUSTOMER</p>
+      <nav class="primary-nav" aria-label="Customer tools">
+        <button class="nav-item" data-page="registration"><span class="nav-icon">⌂</span>Registration portal</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="layer-stack">
+        <p class="nav-label">MESH LAYERS</p>
+        <div class="layer-row"><i class="layer-dot green"></i><span>Edge protection</span><b>01</b></div>
+        <div class="layer-row"><i class="layer-dot violet"></i><span>Regional correlation</span><b>03</b></div>
+        <div class="layer-row"><i class="layer-dot pink"></i><span>Incentive portal</span><b>04</b></div>
+      </div>
+      <div class="sidebar-footer"><span class="avatar">GG</span><span><strong>GridGuard Demo</strong><small>Local simulation</small></span><span class="more">···</span></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>GridGuard Mesh</span><span class="crumb-sep">/</span><strong id="breadcrumbPage">Overview</strong></div>
+        <div class="topbar-actions"><span class="demo-pill"><i></i>SIMULATION ENVIRONMENT</span><span class="top-divider"></span><button class="icon-button" id="refreshButton" title="Refresh data" aria-label="Refresh data">↻</button><span class="top-avatar">GG</span></div>
+      </header>
+
+      <div class="page-wrap">
+        <div class="page-heading">
+          <div><div class="eyebrow" id="pageEyebrow">REGIONAL CONTROL PLANE <span class="eyebrow-line"></span></div><h1 id="pageTitle">Grid assurance console</h1><p id="pageDescription">A live view of edge protection and regional anomaly signals.</p></div>
+          <div class="heading-meta"><div class="region-select"><span class="pin">⌖</span><span><small>REGION</small><strong>Nordrhein-Westphalen</strong></span><span class="chevron">⌄</span></div><span class="last-updated">Updated <strong id="updatedAt">just now</strong></span></div>
+        </div>
+        <section id="pageContent" aria-live="polite"></section>
+        <footer class="app-footer"><span><i class="footer-dot"></i> Mesh core operational</span><span>Prototype · Local data · No live grid connections</span><span>Privacy-first by design <b>↗</b></span></footer>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
+
